@@ -4,6 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
   <title>Local Turístico</title>
@@ -13,8 +18,8 @@
   <main>
 
     <!-- HERO / INTRODUÇÃO -->
-    <header>
-      <p>Sua próxima viagem:</p>
+    <header class="intro">
+      <p class="headline">Sua próxima viagem:</p>
       <h1>Conheça Busan</h1>
 
       <figure>
@@ -30,10 +35,10 @@
     <hr />
 
     <!-- SEÇÃO PRINCIPAL -->
-    <section>
+    <section aria-labelledby="history-title">
       <header>
-        <p>Para os amantes de história</p>
-        <h2>Descubra 3 destinos imperdíveis em Busan</h2>
+        <p class="headline">Para os amantes de história</p>
+        <h2 id="history-title">Descubra 3 destinos imperdíveis em Busan</h2>
         <p>
           As atrações de Busan vão desde templos budistas centenários que pontilham as montanhas e o litoral da cidade
           até praias imaculadas com águas cristalinas. Esta cidade litorânea tem muitas coisas para fazer o ano todo -
@@ -84,8 +89,8 @@
         <footer>
           <strong>Bom para:</strong>
 
-          <ul>
-            <li>História</li>
+          <ul class="tags">
+            <li class="tag tag-history">História</li>
           </ul>
 
           <a href="#templo-beomeo-sa">Saiba mais</a>
@@ -109,10 +114,10 @@
         <footer>
           <strong>Bom para:</strong>
 
-          <ul>
-            <li>Casais</li>
-            <li>Famílias</li>
-            <li>Orçamento</li>
+          <ul class="tags">
+            <li class="tag tag-couples">Casais</li>
+            <li class="tag tag-families">Famílias</li>
+            <li class="tag tag-budget">Orçamento</li>
           </ul>
 
           <a href="#parque-yongdusan">Saiba mais</a>
@@ -123,7 +128,9 @@
     <hr />
 
     <!-- CONCLUSÃO -->
-    <section>
+    <section aria-labelledby="about-busan">
+      <h2 id="about-busan" class="sr-only">Sobre Busan</h2>
+
       <p>
         As melhores coisas para fazer em Busan mostram a reputação da cidade como um importante porto marítimo na Ásia.
         Frequentemente vista como a essência da Coreia do Sul, você experimentará uma atmosfera única em termos de
@@ -133,8 +140,16 @@
   </main>
 
   <!-- RODAPÉ -->
-  <footer>
-    <p>Feito com 💜pela Rocketseat</p>
+  <footer id="footer-page">
+    <p>Feito com
+      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"
+        focusable="false">
+        <path
+          d="M240,102c0,70-103.79,126.66-108.21,129a8,8,0,0,1-7.58,0C119.79,228.66,16,172,16,102A62.07,62.07,0,0,1,78,40c20.65,0,38.73,8.88,50,23.89C139.27,48.88,157.35,40,178,40A62.07,62.07,0,0,1,240,102Z">
+        </path>
+      </svg>
+      pela Rocketseat
+    </p>
   </footer>
 </body>
 
