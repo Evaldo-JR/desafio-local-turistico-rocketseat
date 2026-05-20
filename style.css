@@ -7,6 +7,10 @@
   --text-headline: #E1624F;
   --accent-blue: #0C51A7;
   --accent-orange: #E95E10;
+  --accent-green: #2D6A4F;
+  --accent-brown: #5c4033;
+  --accent-crimson: #DC143C;
+  --accent-magenta: #770058;
   --accent-pink: #E5245E;
   --accent-purple: #591B98;
 }
@@ -59,6 +63,13 @@ h3 {
 
 p {
   color: var(--text-secondary);
+}
+
+p:not(.headline) {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-top: 16px;
 }
 
 .headline {
@@ -142,6 +153,22 @@ article footer {
   list-style-position: inside;
 }
 
+.tag-nature {
+  color: var(--accent-green);
+}
+
+.tag-adventure {
+  color: var(--accent-brown);
+}
+
+.tag-engineering {
+  color: var(--accent-crimson);
+}
+
+.tag-education {
+  color: var(--accent-magenta);
+}
+
 .tag-history {
   color: var(--accent-blue);
 }
@@ -160,12 +187,22 @@ article footer {
 
 article footer a {
   display: inline-block;
-  margin-top: 16px;
-  padding: 12px 24px;
-  background-color: var(--accent-blue);
+  font-size: 18px;
   color: #fff;
+  background-color: var(--accent-blue);
+  margin-top: 16px;
+  padding: 8px 20px;
   text-decoration: none;
   border-radius: 8px;
+  transition: filter 0.3s ease;
+}
+
+article footer a:hover {
+  filter: brightness(1.1);
+}
+
+#conclusion+p {
+  text-align: center;
 }
 
 #footer-page {
